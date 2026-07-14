@@ -453,6 +453,10 @@
     "CARROT_KNOWHOW_MANUAL": {
       "name": "노하우 교본",
       "description": "어린 캐럿이나 광부 캐럿의 특성을 이것이 노하우여!로 바꾼다."
+    },
+    "ASHEN_SMOKE_MANUAL": {
+      "name": "회연 교본",
+      "description": "스모퀸의 특성을 회연의 마녀로 바꾼다."
     }
   },
   "SpeciesBoosterItem": {

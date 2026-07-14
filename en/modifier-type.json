@@ -453,6 +453,10 @@
     "CARROT_KNOWHOW_MANUAL": {
       "name": "Knowhow Manual",
       "description": "Changes a Young Carrot or Miner Carrot's ability to This Is Knowhow!"
+    },
+    "ASHEN_SMOKE_MANUAL": {
+      "name": "Ashen Smoke Manual",
+      "description": "Changes Smoqueen's ability to Ashen Smoke Witch."
     }
   },
   "SpeciesBoosterItem": {
