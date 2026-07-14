@@ -1362,5 +1362,13 @@
   "plagueDoctor": {
     "name": "Plague Doctor",
     "description": "While this Pokemon is active, allies that are Poison-type or poisoned are treated as if their Attack and Sp. Atk were raised by 1 stage."
+  },
+  "backboneKnight": {
+    "name": "Backbone Knight",
+    "description": "This Pokemon cannot flinch or be stopped by paralysis. Once per battle, it survives a knockout blow with 1 HP."
+  },
+  "neuroVoltage": {
+    "name": "Neuro Voltage",
+    "description": "Boosts the power of damaging moves, but each successful hit costs some of this Pokemon's max HP."
   }
 }
